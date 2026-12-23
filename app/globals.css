@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #5150dd;
+  --color-bright: #4f50ec;
+  --color-soft: #cacaf4;
+  --color-muted: #9190d0;
+  --animate-rise: rise 0.6s ease both;
+  --animate-sheen: sheen 7s ease-in-out infinite;
+  --animate-marquee: marquee 30s linear infinite;
+  @keyframes rise { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: none; } }
+  @keyframes sheen { 0% { translate: 0 0; } 55%, 100% { translate: 700% 0; } }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+  body { color: #14142b; overflow-x: hidden; }
+  ::selection { background: #cacaf4; }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "mtc-website",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "next": "^16.5.3",
+    "postcss": "^8.5.35",
+    "react": "^19",
+    "react-dom": "^19",
+    "tailwindcss": "^4.3.5"
+  }
+}
